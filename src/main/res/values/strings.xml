@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PA Ticket Hub</string>
+    <string name="txtTitle">Ayana - Ticket Hub</string>
+    <string name="imgDescription">ticket</string>
+    <string name="btnPayment">Calculate cost</string>
+    <string name="hint">" Enter the quantity of tickets"</string>
+    <string-array name="strarray">
+        <item> Pop Music Festival - $49.99</item>
+        <item> Jazz Music Festival - $45.99</item>
+        <item> Country Music Festival - $42.99</item>
+    </string-array>
+</resources>
